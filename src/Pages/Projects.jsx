@@ -1,69 +1,85 @@
 
 import React from "react";
 import {
-  Box,
   Container,
   Typography,
   Grid,
   Card,
   CardMedia,
   CardContent,
-  Chip
+  Box
 } from "@mui/material";
-
 import { Link } from "react-router-dom";
-import { projects } from '../Data/ProjectData'
+
+const projects = [
+  {
+    title: "Running Tracks",
+    category: "running-track",
+    image: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=900",
+    description: "Professional running tracks and athletic track facilities."
+  },
+  {
+    title: "Cricket & Football Grounds",
+    category: "cricket-football",
+    image: "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=900",
+    description: "Cricket grounds and football grounds for all levels."
+  },
+  {
+    title: "Indoor Badminton & Squash",
+    category: "indoor-badminton-squash",
+    image: "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=900",
+    description: "Indoor badminton and squash court facilities."
+  },
+  {
+    title: "Pickleball & Paddle Courts",
+    category: "pickleball-paddle",
+    image: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=900",
+    description: "Modern pickleball and paddle court facilities."
+  },
+  {
+    title: "Box Cricket & Futsal Courts",
+    category: "box-cricket-futsal",
+    image: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900",
+    description: "Box cricket arenas and futsal football courts."
+  },
+  {
+    title: "Basketball & Tennis Courts",
+    category: "basketball-tennis",
+    image: "https://images.unsplash.com/photo-1505666287802-931dc83948e9?w=900",
+    description: "Outdoor and professional basketball and tennis courts."
+  },
+  {
+    title: "Badminton Courts",
+    category: "badminton",
+    image: "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=900",
+    description: "Indoor and outdoor badminton court development."
+  },
+  {
+    title: "Outdoor Children's Play Areas",
+    category: "children-play",
+    image: "https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=900",
+    description: "Outdoor children's playgrounds and play equipment."
+  }
+];
 
 function Projects() {
   return (
     <Box className="projects-page">
+      <Container maxWidth="lg">
+        <Typography variant="h3" className="projects-heading">
+          OUR PROJECTS
+        </Typography>
 
-      <Box className="projects-hero">
-        <Container maxWidth="lg">
-          <Typography variant="h2" className="projects-hero-title">
-            OUR PROJECTS
-          </Typography>
+        <Typography className="projects-description">
+          Explore our sports infrastructure and recreational facility solutions.
+        </Typography>
 
-          <Typography variant="h6" className="projects-hero-subtitle">
-            Creating world-class sports facilities,
-            playgrounds and recreation spaces.
-          </Typography>
-        </Container>
-      </Box>
-
-      <Container maxWidth="lg" className="projects-container">
-
-        <Box className="projects-heading">
-          <Typography variant="overline">
-            WHAT WE BUILD
-          </Typography>
-
-          <Typography variant="h3" fontWeight="bold">
-            Explore Our Infrastructure
-          </Typography>
-
-          <Typography>
-            From professional sports courts to kids' play areas,
-            we create spaces for sports, fitness and recreation.
-          </Typography>
-
-          <Chip
-            label="Illustrative facility images"
-            color="success"
-            variant="outlined"
-            sx={{ mt: 2 }}
-          />
-        </Box>
-
-        <Grid container spacing={3}>
+        <Grid container spacing={4}>
           {projects.map((project) => (
-            <Grid
-              size={{ xs: 12, sm: 6, md: 4 }}
-              key={project.slug}
-            >
+            <Grid size={{ xs: 12, sm: 6, md: 4 }} key={project.category}>
               <Card
                 component={Link}
-                to={`/projects/${project.slug}`}
+                to={`/projects/${project.category}`}
                 className="project-card"
                 sx={{
                   textDecoration: "none",
@@ -73,51 +89,30 @@ function Projects() {
               >
                 <CardMedia
                   component="img"
-                  height="230"
+                  height="220"
                   image={project.image}
                   alt={project.title}
                 />
 
-                <CardContent className="project-card-content">
-
-                  <Chip
-                    label={project.category}
-                    size="small"
-                    color="success"
-                    sx={{ mb: 1 }}
-                  />
-
-                  <Typography
-                    variant="h6"
-                    fontWeight="bold"
-                    gutterBottom
-                  >
+                <CardContent>
+                  <Typography variant="h5" fontWeight="bold">
                     {project.title}
                   </Typography>
 
-                  <Typography
-                    variant="body2"
-                    color="text.secondary"
-                  >
+                  <Typography color="text.secondary" sx={{ mt: 1 }}>
                     {project.description}
                   </Typography>
 
                   <Typography
-                    sx={{
-                      mt: 2,
-                      color: "#e52327",
-                      fontWeight: "bold"
-                    }}
+                    sx={{ mt: 2, color: "#168044", fontWeight: "bold" }}
                   >
                     Explore More →
                   </Typography>
-
                 </CardContent>
               </Card>
             </Grid>
           ))}
         </Grid>
-
       </Container>
     </Box>
   );

@@ -1,0 +1,139 @@
+
+.services-page {
+  background: #f7f8fa;
+  min-height: 100vh;
+}
+
+/* HERO SECTION */
+.services-hero {
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg, #101820, #263746);
+  color: white;
+  text-align: center;
+  padding: 100px 20px 60px;
+}
+
+.services-hero h2 {
+  font-weight: 800;
+  margin-bottom: 18px;
+  color: white;
+}
+
+.services-hero h6 {
+  max-width: 700px;
+  margin: auto;
+  color: #dddddd;
+  line-height: 1.7;
+}
+
+/* SERVICES CONTAINER */
+.services-container {
+  padding-top: 65px;
+  padding-bottom: 60px;
+}
+
+.services-heading {
+  text-align: center;
+  font-weight: 800 !important;
+  color: #17232e;
+}
+
+.services-subheading {
+  text-align: center;
+  color: #666;
+  margin: 15px auto 40px !important;
+  max-width: 650px;
+}
+
+/* SERVICE CARDS */
+.service-card {
+  height: 100%;
+  min-height: 245px;
+  border-radius: 14px !important;
+  transition: 0.3s ease !important;
+  border: 1px solid #eeeeee;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05) !important;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* ICONS */
+.service-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 12px;
+  background: #fff0f0;
+  color: #e52327;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.service-icon svg {
+  font-size: 32px;
+}
+
+/* CARD TEXT */
+.service-title {
+  font-weight: 700 !important;
+  color: #17232e;
+  margin-bottom: 12px !important;
+}
+
+.service-description {
+  color: #666;
+  line-height: 1.7 !important;
+}
+
+/* BOTTOM CTA */
+.services-cta {
+  margin-top: 65px;
+  padding: 45px 20px;
+  border-radius: 16px;
+  background: #17232e;
+  text-align: center;
+  color: white;
+}
+
+.services-cta h4 {
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.services-cta p {
+  color: #dddddd;
+  margin-bottom: 25px;
+}
+
+.services-button {
+  background: #e52327 !important;
+  padding: 12px 28px !important;
+  border-radius: 30px !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+}
+
+.services-button:hover {
+  background: #b9181d !important;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  .services-hero {
+    min-height: 300px;
+  }
+
+  .services-hero h2 {
+    font-size: 2.2rem;
+  }
+
+  .services-container {
+    padding-top: 40px;
+  }
+}

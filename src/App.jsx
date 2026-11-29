@@ -11,9 +11,10 @@ import Quote from "./Pages/Quote";
 import About from "./Pages/About";
 import Process from "./Pages/Process";
 import Cricket from "./Pages/Cricket";
-function Services() {
-  return <h1>Infrastructure Services</h1>;
-}
+import Services from './Pages/Services'
+// function Services() {
+//   return <h1>Infrastructure Services</h1>;
+// }
 
 // function Projects() {
 //   return <h1>Our Projects</h1>;
