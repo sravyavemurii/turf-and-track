@@ -13,6 +13,9 @@
   color: white;
   text-align: center;
   padding: 100px 20px 60px;
+    background:
+    linear-gradient(rgba(0, 25, 15, 0.78), rgba(0, 25, 15, 0.78)),
+    url("/images/home_bg.png") center/cover no-repeat;
 }
 
 .services-hero h2 {
@@ -68,7 +71,7 @@
   height: 58px;
   border-radius: 12px;
   background: #fff0f0;
-  color: #e52327;
+  color: #178447;
   display: flex;
   align-items: center;
   justify-content: center;

@@ -29,18 +29,19 @@ const services = [
       "Complete development of football grounds, cricket grounds, basketball courts, tennis courts and other sports facilities.",
     icon: <SportsSoccer />
   },
+   {
+    title: "Indoor Sports Infrastructure",
+    description:
+      "Modern indoor sports facilities including badminton courts, squash courts and multi-sport spaces.",
+    icon: <Stadium />
+  },
   {
     title: "Synthetic Flooring & Turf Installation",
     description:
       "Installation of artificial turf, synthetic surfaces and high-quality sports flooring for different sports.",
     icon: <Layers />
   },
-  {
-    title: "Indoor Sports Infrastructure",
-    description:
-      "Modern indoor sports facilities including badminton courts, squash courts and multi-sport spaces.",
-    icon: <Stadium />
-  },
+ 
   {
     title: "Children's Play Area Development",
     description:
