@@ -20,7 +20,7 @@ function Navbar() {
   const menuItems = [
     { name: "Home", path: "/" },
     { name: "About Us", path: "/about" },
-    { name: "Infrastructure Services", path: "/services" },
+    // { name: "Infrastructure Services", path: "/services" },
     { name: "Projects", path: "/projects" },
     { name: "Our Process", path: "/process" }
   ];
