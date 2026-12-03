@@ -791,6 +791,7 @@ body:has(.home-page) {
     max-width: 100%;
     font-size: clamp(32px, 9vw, 44px) !important;
     line-height: 1.12 !important;
+     color :white;
   }
 
   .hero-description {
@@ -798,6 +799,7 @@ body:has(.home-page) {
     margin: 16px 0 !important;
     font-size: 16px !important;
     line-height: 1.55 !important;
+    color :white;
   }
 
   .hero-buttons {
@@ -808,7 +810,7 @@ body:has(.home-page) {
   }
 
   .hero-buttons .MuiButton-root {
-    width: 100%;
+    width: 50%;
     min-height: 48px;
   }
 
