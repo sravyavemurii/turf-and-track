@@ -174,8 +174,10 @@ body:has(.home-page) {
 }
 
 .hero-buttons {
-  margin-top: 25px;
+  display: flex;
+  align-items: center;
   gap: 16px;
+  flex-wrap: wrap;
 }
 
 .hero-buttons .MuiButton-root {
@@ -803,10 +805,10 @@ body:has(.home-page) {
   }
 
   .hero-buttons {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 12px;
-    margin-top: 24px;
+    display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
   }
 
   .hero-buttons .MuiButton-root {
@@ -976,8 +978,10 @@ body:has(.home-page) {
 }
 
 .hero-buttons {
-  margin-top: 25px;
+   display: flex;
+  align-items: center;
   gap: 16px;
+  flex-wrap: wrap;
 }
 
 /* Mobile */
@@ -1003,9 +1007,80 @@ body:has(.home-page) {
 
   .hero-buttons {
     flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
   }
 
   .hero-buttons .MuiButton-root {
     width: 100%;
   }
+}
+
+/* DESKTOP NAVIGATION */
+.menu-button {
+  display: none !important;
+}
+
+/* MOBILE NAVIGATION */
+@media (max-width: 768px) {
+  .navbar {
+    width: 100% !important;
+    background: rgba(0, 0, 0, 0.35) !important;
+  }
+
+  .navbar-toolbar {
+    width: 100%;
+    min-height: 75px !important;
+    height: 75px;
+    padding: 0 18px !important;
+  }
+
+  .brand-logo img {
+    width: 170px;
+    height: 65px;
+    object-fit: contain;
+  }
+
+  .nav-links {
+    display: none !important;
+  }
+
+  .menu-button {
+    display: flex !important;
+    color: white !important;
+    margin-left: auto !important;
+  }
+
+  .menu-button svg {
+    font-size: 32px;
+  }
+}
+
+/* SMALL MOBILE SCREENS */
+@media (max-width: 380px) {
+  .brand-logo img {
+    width: 145px;
+  }
+
+  .navbar-toolbar {
+    padding: 0 12px !important;
+  }
+}
+
+/* MOBILE DROPDOWN */
+.mobile-menu .MuiPaper-root {
+  min-width: 220px;
+  margin-top: 8px;
+  border-radius: 10px;
+}
+
+.mobile-menu .MuiMenuItem-root {
+  font-size: 15px;
+  font-weight: 600;
+  padding: 13px 20px;
+}
+
+.mobile-menu .Mui-selected {
+  color: #e52327 !important;
+  background: #fff0f0 !important;
 }
