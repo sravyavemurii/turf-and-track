@@ -1,5 +1,5 @@
 
-import React from "react";
+import React, { useState } from "react";
 import {
   Typography,
   Button,
@@ -7,9 +7,13 @@ import {
   Box
 } from "@mui/material";
 
+import QuoteDrawer from "../Components/QuoteDrawer";
 import { Link } from "react-router-dom";
 
 function Homepage() {
+
+  const [quoteOpen, setQuoteOpen] = useState(false);
+
   return (
     <Box className="home-page">
 
@@ -47,12 +51,8 @@ function Homepage() {
             </Button>
 
             <Button
-              component="a"
-              href="https://wa.me/919989979961?text=Hi%20TURF%20AND%20TRACK%2C%20I%20am%20interested%20in%20getting%20a%20quotation%20for%20a%20sports%20infrastructure%20project."
-              target="_blank"
-              rel="noopener noreferrer"
-              variant="outlined"
-              className="quote-button"
+              variant="contained"
+              onClick={() => setQuoteOpen(true)}
             >
               Request a Quote
             </Button>
@@ -62,6 +62,11 @@ function Homepage() {
         </Box>
 
       </Container>
+
+      <QuoteDrawer
+        open={quoteOpen}
+        onClose={() => setQuoteOpen(false)}
+      />
 
     </Box>
   );

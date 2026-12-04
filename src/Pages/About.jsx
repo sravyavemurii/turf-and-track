@@ -26,7 +26,7 @@ import {
   ChildCare,
   FitnessCenter
 } from "@mui/icons-material";
-
+// import QuoteForm from "../Components/Quote"
 function About() {
 
   const strengths = [
